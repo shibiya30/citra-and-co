@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Citra & Co. </title>
+    <title> Citra & Co. </title>
 
     <!-- External CSS -->
     <link rel="stylesheet" href="style.css">
@@ -24,21 +24,21 @@
         </div>
 
         <!-- Navigation -->
-        <nav class="navigation">
-            <a href="#" class="active">HOME</a>
-            <a href="#">SHOP</a>
-            <a href="#">COLLECTIONS</a>
-            <a href="#">JOURNAL</a>
-            <a href="#">STUDIO</a>
-            <a href="#">ABOUT</a>
-            <a href="#">CONTACT</a>
+        <nav class="navigation" aria-label="Main navigation">
+            <a href="#home" class="active">HOME</a>
+            <a href="#shop">SHOP</a>
+            <a href="#collections">COLLECTIONS</a>
+            <a href="#journal">JOURNAL</a>
+            <a href="#studio">STUDIO</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
         </nav>
 
         <!-- User Actions -->
         <div class="header-actions">
-            <a href="#" class="sign-in">SIGN IN</a>
+            <a href="#contact" class="sign-in">SIGN IN</a>
 
-            <a href="#" class="bag">
+            <a href="#studio-pick" class="bag">
                 <span class="bag-dot"></span>
                 BAG (2)
             </a>
@@ -50,7 +50,7 @@
     <main>
 
         <!-- Page Title -->
-        <section class="page-title">
+        <section class="page-title" id="home">
 
             <h1>
                 SUNLIT OBJECTS & ELEMENTS
@@ -59,13 +59,8 @@
 
         </section>
 
-    </main>
-
-</body>
-</html>
-
 <!-- Hero / Signature Collection Section -->
-<section class="hero">
+<section class="hero" id="shop">
 
     <!-- Left Content -->
     <div class="hero-content">
@@ -99,14 +94,14 @@
             stems for an effortless still life.
         </p>
 
-        <a href="#" class="shop-button">SHOP NOW</a>
+        <a href="#studio-pick" class="shop-button">SHOP NOW</a>
 
     </div>
 
     <!-- Right Product Display -->
     <div class="hero-image">
         <img src="https://static.vecteezy.com/system/resources/thumbnails/072/287/020/small/minimalist-aesthetic-still-life-elegant-ceramic-vases-and-spring-blossom-branch-on-a-neutral-background-photo.jpg" 
-        alt=" Hand made decoeative ceramic vase">
+        alt="Handmade decorative ceramic vase">
         
     </div>
 
@@ -151,9 +146,9 @@
         <!-- Arrow Buttons -->
         <div class="testimonial-buttons">
 
-            <a href="#" class="arrow previous">&larr;</a>
+            <button type="button" class="arrow previous" aria-label="Previous testimonial">&larr;</button>
 
-            <a href="#" class="arrow next">&rarr;</a>
+            <button type="button" class="arrow next" aria-label="Next testimonial">&rarr;</button>
 
         </div>
 
@@ -163,7 +158,7 @@
 
 
 <!-- Collections Section -->
-<section class="collections">
+<section class="collections" id="collections">
 
     <!-- Left Column: Citrus Collection -->
     <div class="citrus-panel">
@@ -226,8 +221,8 @@
 
         <!-- Navigation Buttons -->
         <div class="fresh-buttons">
-            <a href="#" class="fresh-arrow">&larr;</a>
-            <a href="#" class="fresh-arrow active">&rarr;</a>
+            <button type="button" class="fresh-arrow" aria-label="Previous collection">&larr;</button>
+            <button type="button" class="fresh-arrow active" aria-label="Next collection">&rarr;</button>
         </div>
 
     </div>
@@ -235,7 +230,7 @@
 </section>
 
 <!-- Crafted Slowly & Feature Cards Section -->
-<section class="crafted-section">
+<section class="crafted-section" id="about">
 
     <!-- Left Content -->
     <div class="crafted-content">
@@ -304,7 +299,7 @@
 </section>
 
 <!-- Shop / Studio Pick Product Section -->
-<section class="studio-section">
+<section class="studio-section" id="studio-pick">
 
     <!-- Left Product Display -->
     <div class="studio-display">
@@ -405,7 +400,7 @@
 </section>
 
 <!-- Screenshot 7 - Journal & Shop the Look -->
-<section class="journal-section">
+<section class="journal-section" id="journal">
 
     <!-- Left Orange Journal Panel -->
     <div class="journal-banner">
@@ -422,8 +417,8 @@
         </p>
 
         <div class="journal-links">
-            <a href="#">READ THE JOURNAL</a>
-            <a href="#">STYLING GUIDE</a>
+            <a href="#journal">READ THE JOURNAL</a>
+            <a href="#collections">STYLING GUIDE</a>
         </div>
 
     </div>
@@ -501,7 +496,7 @@
 
 <!-- Screenshot 8 - Visit Our Studio & Newsletter Form -->
 
-<section class="visit-newsletter">
+<section class="visit-newsletter" id="studio">
 
     <!-- Left Side: Visit Our Studio -->
     <div class="visit-studio">
@@ -517,7 +512,7 @@
             or book a private pottery session for two.
         </p>
 
-        <a href="#" class="book-button">
+        <a href="#contact" class="book-button">
             BOOK A VISIT
         </a>
 
@@ -527,7 +522,7 @@
     <!-- Right Side: Newsletter -->
     <div class="newsletter-box">
 
-        <div class="newsletter-content">
+        <div class="newsletter-content" id="contact">
 
             <p class="newsletter-label">
                 THE CITRA LETTER
@@ -578,11 +573,7 @@
     </div>
 
 </section>
-
-
-
-
-
+    </main>
 <!-- Screenshot 9 - Footer -->
 
 <footer class="site-footer">
@@ -604,3 +595,6 @@
     </nav>
 
 </footer>
+
+</body>
+</html>

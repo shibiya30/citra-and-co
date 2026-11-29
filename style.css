@@ -1078,3 +1078,558 @@ body {
     }
 
 }
+
+/* Screenshot 6 - Shop / Studio Pick Product Card */
+
+.studio-section {
+    width: 90%;
+    min-height: 445px;
+    margin: 30px auto;
+    padding: 40px;
+
+    background-color: #eaf1f1;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+/* LEFT PRODUCT DISPLAY */
+
+.studio-display {
+    width: 57%;
+    height: 360px;
+    position: relative;
+}
+
+/* Small Labels */
+
+.new-label,
+.price-label {
+    position: absolute;
+    top: 0;
+
+    background-color: white;
+    color: #888;
+
+    padding: 6px 12px;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.new-label {
+    left: 12%;
+}
+
+.price-label {
+    right: 15%;
+}
+
+/* Fruit Bowl */
+
+.fruit-bowl {
+    position: absolute;
+    width: 210px;
+    height: 160px;
+    left: 5%;
+    top: 110px;
+}
+
+/* Bowl Fruits */
+
+.bowl-fruits {
+    position: absolute;
+    width: 100%;
+    height: 90px;
+    top: 0;
+}
+
+.fruit {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle at 30% 25%,
+        #ffb24e,
+        #f58219,
+        #dc670d
+    );
+
+    box-shadow: 2px 5px 8px rgba(0,0,0,0.08);
+}
+
+.fruit::before {
+    content: "";
+    position: absolute;
+    width: 6px;
+    height: 8px;
+    background-color: #64843c;
+    top: -4px;
+    left: 22px;
+    border-radius: 50%;
+}
+
+.fruit-one {
+    left: 5px;
+    top: 35px;
+}
+
+.fruit-two {
+    left: 43px;
+    top: 10px;
+}
+
+.fruit-three {
+    left: 88px;
+    top: 0;
+}
+
+.fruit-four {
+    left: 132px;
+    top: 18px;
+}
+
+.fruit-five {
+    left: 162px;
+    top: 43px;
+}
+
+/* White Bowl */
+
+.bowl {
+    position: absolute;
+    width: 200px;
+    height: 90px;
+    top: 65px;
+    left: 0;
+
+    background: linear-gradient(
+        100deg,
+        #e8e7e3,
+        #ffffff,
+        #e9e7e3
+    );
+
+    border-radius: 5px 5px 50% 50%;
+
+    box-shadow: 10px 20px 20px rgba(0,0,0,0.08);
+}
+
+/* Ceramic Vase */
+
+.decor-vase {
+    position: absolute;
+    width: 82px;
+    height: 115px;
+
+    left: 63%;
+    top: 135px;
+
+    background: linear-gradient(
+        90deg,
+        #e5e4e0,
+        #ffffff,
+        #e8e6e2
+    );
+
+    border-radius: 5px 5px 2px 2px;
+}
+
+.decor-vase::before {
+    content: "";
+    position: absolute;
+    width: 80px;
+    height: 35px;
+    top: -22px;
+    background: #f4f2ee;
+    border-radius: 50%;
+}
+
+/* Decorative Vase Stems */
+
+.vase-stem {
+    position: absolute;
+    width: 7px;
+    height: 65px;
+    top: -85px;
+
+    background: repeating-linear-gradient(
+        to bottom,
+        #c5a36d 0px,
+        #c5a36d 3px,
+        #f1dfbd 4px,
+        #c5a36d 7px
+    );
+
+    border-radius: 50%;
+}
+
+.stem-a {
+    left: 25px;
+    transform: rotate(-8deg);
+}
+
+.stem-b {
+    left: 55px;
+    transform: rotate(12deg);
+}
+
+/* Small Plant Vase */
+
+.plant-vase {
+    position: absolute;
+    width: 72px;
+    height: 38px;
+
+    left: 78%;
+    top: 230px;
+
+    background: linear-gradient(
+        #ffffff,
+        #e9e7e2
+    );
+
+    border-radius: 8px 8px 45% 45%;
+}
+
+/* Plant Leaves */
+
+.plant-leaf {
+    position: absolute;
+    width: 18px;
+    height: 35px;
+
+    background-color: #64834e;
+    border-radius: 100% 0 100% 0;
+
+    top: -23px;
+}
+
+.leaf-one {
+    left: 10px;
+    transform: rotate(-35deg);
+}
+
+.leaf-two {
+    left: 28px;
+    transform: rotate(5deg);
+}
+
+.leaf-three {
+    left: 45px;
+    transform: rotate(35deg);
+}
+
+/* Single Orange */
+
+.single-orange {
+    position: absolute;
+    width: 58px;
+    height: 58px;
+
+    left: 42%;
+    bottom: 45px;
+
+    background: radial-gradient(
+        circle at 30% 25%,
+        #ffb34f,
+        #f47b13,
+        #db660c
+    );
+
+    border-radius: 50%;
+
+    box-shadow: 8px 12px 15px rgba(0,0,0,0.08);
+}
+
+.single-orange::before {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 9px;
+    background: #64843c;
+    top: -4px;
+    left: 26px;
+    border-radius: 50%;
+}
+
+/* RIGHT PRODUCT CARD */
+
+.studio-card {
+    width: 43%;
+    min-height: 330px;
+
+    background-color: #ffffff;
+    border-radius: 12px;
+
+    padding: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+}
+
+/* Product Information */
+
+.product-information {
+    flex: 1;
+}
+
+/* Product Top */
+
+.product-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.studio-pick {
+    color: #c98d57;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.rating {
+    color: #d9984f;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Product Name */
+
+.product-information h2 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    letter-spacing: 1px;
+    color: #292929;
+    margin-bottom: 20px;
+}
+
+/* Product Image Area */
+
+.product-image {
+    height: 125px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 15px;
+}
+
+/* Amber Bud Vase */
+
+.amber-vase {
+    position: relative;
+    width: 115px;
+    height: 115px;
+
+    background: radial-gradient(
+        circle at 35% 30%,
+        #f9dfc8,
+        #f4c4a4,
+        #e9aa82
+    );
+
+    border-radius: 50%;
+}
+
+/* Vase Shape */
+
+.amber-vase::after {
+    content: "";
+    position: absolute;
+    width: 48px;
+    height: 68px;
+
+    background: linear-gradient(
+        90deg,
+        #d5a174,
+        #e8b98f,
+        #d2a071
+    );
+
+    left: 34px;
+    bottom: 22px;
+
+    border-radius: 45% 45% 50% 50%;
+}
+
+.vase-neck {
+    position: absolute;
+    width: 16px;
+    height: 15px;
+
+    background-color: #aa6e3b;
+
+    top: 12px;
+    left: 49px;
+
+    z-index: 1;
+    border-radius: 2px;
+}
+
+/* Product Description */
+
+.product-description {
+    color: #888;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Product Buttons */
+
+.product-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.details-button,
+.add-button {
+    display: inline-block;
+    padding: 11px 14px;
+
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.details-button {
+    background-color: #fce4d4;
+    color: #c58b59;
+}
+
+.add-button {
+    background-color: #f58225;
+    color: white;
+}
+
+/* COLOUR SWATCHES */
+
+.colour-swatches {
+    width: 45px;
+
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+    padding: 8px 0;
+}
+
+.swatch {
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+}
+
+.swatch.peach {
+    background-color: #ffe0ca;
+}
+
+.swatch.pink {
+    background-color: #f3c4ae;
+}
+
+.swatch.blue {
+    background-color: #eaf1f1;
+}
+
+.swatch.cream {
+    background-color: #eeeee8;
+}
+
+.swatch.orange {
+    background-color: #f8c6a4;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .studio-section {
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .studio-display {
+        width: 50%;
+    }
+
+    .studio-card {
+        width: 50%;
+        padding: 18px;
+    }
+
+    .fruit-bowl {
+        transform: scale(0.85);
+        transform-origin: left center;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .studio-section {
+        flex-direction: column;
+        padding: 25px 15px;
+    }
+
+    .studio-display {
+        width: 100%;
+        height: 330px;
+    }
+
+    .studio-card {
+        width: 100%;
+        min-height: 330px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .studio-card {
+        padding: 15px 10px;
+        gap: 8px;
+    }
+
+    .product-information h2 {
+        font-size: 14px;
+    }
+
+    .product-description {
+        font-size: 11px;
+    }
+
+    .details-button,
+    .add-button {
+        padding: 10px 8px;
+        font-size: 9px;
+    }
+
+    .colour-swatches {
+        width: 38px;
+    }
+
+    .swatch {
+        width: 25px;
+        height: 25px;
+    }
+
+}

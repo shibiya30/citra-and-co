@@ -203,6 +203,7 @@ body {
     min-height: 450px;
     margin: 20px auto;
     padding: 55px 60px;
+    margin-bottom: 0;
 
     display: flex;
     align-items: center;
@@ -318,214 +319,7 @@ body {
     overflow: hidden;
 }
 
-/* White Ceramic Vase */
 
-.white-vase {
-    position: absolute;
-    width: 145px;
-    height: 155px;
-    left: 22%;
-    bottom: 15px;
-
-    background: linear-gradient(
-        100deg,
-        #e5e3df,
-        #ffffff,
-        #e9e6e1
-    );
-
-    border-radius: 48% 48% 43% 43%;
-    box-shadow: 15px 20px 25px rgba(0,0,0,0.08);
-}
-
-/* Green Branch */
-
-.branch {
-    position: absolute;
-    width: 3px;
-    height: 160px;
-    left: 36%;
-    bottom: 155px;
-    background: #526e45;
-    transform: rotate(-5deg);
-}
-
-.branch span {
-    position: absolute;
-    width: 14px;
-    height: 35px;
-    background: #688c51;
-    border-radius: 100% 0 100% 0;
-}
-
-.branch span:nth-child(1) {
-    top: 10px;
-    left: -25px;
-    transform: rotate(-45deg);
-}
-
-.branch span:nth-child(2) {
-    top: 35px;
-    left: 10px;
-    transform: rotate(45deg);
-}
-
-.branch span:nth-child(3) {
-    top: 65px;
-    left: -28px;
-    transform: rotate(-50deg);
-}
-
-.branch span:nth-child(4) {
-    top: 90px;
-    left: 12px;
-    transform: rotate(45deg);
-}
-
-.branch span:nth-child(5) {
-    top: 120px;
-    left: -25px;
-    transform: rotate(-45deg);
-}
-
-/* Peach Vase */
-
-.peach-vase {
-    position: absolute;
-    width: 75px;
-    height: 110px;
-    right: 23%;
-    bottom: 95px;
-    background: linear-gradient(
-        90deg,
-        #efb39b,
-        #f9c8b3,
-        #e9a58d
-    );
-    border-radius: 12px 12px 8px 8px;
-}
-
-.vase-mouth {
-    position: absolute;
-    width: 75px;
-    height: 15px;
-    top: -6px;
-    background: #e9ad96;
-    border-radius: 50%;
-}
-
-/* Decorative Stems */
-
-.stem {
-    position: absolute;
-    width: 3px;
-    background: #718c55;
-    transform-origin: bottom;
-}
-
-.stem-one {
-    height: 100px;
-    right: 28%;
-    bottom: 200px;
-    transform: rotate(-20deg);
-}
-
-.stem-two {
-    height: 90px;
-    right: 23%;
-    bottom: 200px;
-    transform: rotate(10deg);
-}
-
-.stem-three {
-    height: 75px;
-    right: 18%;
-    bottom: 200px;
-    transform: rotate(35deg);
-}
-
-/* Oranges */
-
-.orange {
-    position: absolute;
-    width: 55px;
-    height: 55px;
-    background: radial-gradient(
-        circle at 35% 30%,
-        #ffb34b,
-        #f47b13,
-        #df640b
-    );
-    border-radius: 50%;
-    bottom: 15px;
-}
-
-.orange-one {
-    right: 37%;
-}
-
-.orange-two {
-    right: 26%;
-    width: 52px;
-    height: 52px;
-}
-
-.orange-three {
-    left: 12%;
-    width: 25px;
-    height: 25px;
-    bottom: 10px;
-}
-
-/* Orange Slice */
-
-.orange-slice {
-    position: absolute;
-    width: 85px;
-    height: 45px;
-    right: 4%;
-    bottom: 50px;
-
-    background: #f58a24;
-    border: 4px solid #f5c18c;
-    border-radius: 0 0 90px 90px;
-
-    transform: rotate(-12deg);
-}
-
-/* Small Vase */
-
-.small-vase {
-    position: absolute;
-    width: 42px;
-    height: 65px;
-    right: 16%;
-    bottom: 15px;
-    background: #f3b49d;
-    border-radius: 40% 40% 12px 12px;
-}
-
-.small-vase::before {
-    content: "";
-    position: absolute;
-    width: 42px;
-    height: 12px;
-    top: -4px;
-    background: #e9a88e;
-    border-radius: 50%;
-}
-
-/* Display Shelf */
-
-.shelf {
-    position: absolute;
-    width: 190px;
-    height: 13px;
-    right: 9%;
-    bottom: 95px;
-    background: #edb59b;
-    box-shadow: 0 5px 10px rgba(0,0,0,0.08);
-}
 
 /* Responsive Design */
 
@@ -594,4 +388,181 @@ body {
         min-height: 270px;
         transform: scale(0.95);
     }
+}
+
+/* Stats & Testimonial Section */
+
+.stats-testimonial {
+    width: 90%;
+    min-height: 155px;
+    margin: 55px auto;
+    margin-bottom: 0;
+
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+
+    border: 1px solid #dddddd;
+}
+
+
+/* Statistics Section */
+
+.stats {
+    width: 36%;
+    background-color: #f5f5f5;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    padding: 25px 15px;
+    box-sizing: border-box;
+}
+
+.stat-item {
+    text-align: left;
+}
+
+.stat-item h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: #d98243;
+    margin-bottom: 8px;
+}
+
+.stat-item p {
+    font-size: 10px;
+    color: #888888;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+/* Testimonial Section */
+
+.testimonial {
+    width: 64%;
+    box-sizing: border-box;
+    background-color: #ff963f;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 25px 35px;
+    gap: 20px;
+}
+
+/* Quote Icon */
+
+.quote-icon {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Testimonial Content */
+
+.testimonial-content {
+    flex: 1;
+    text-align: right;
+}
+
+.quote {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.author {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #ffe0c2;
+}
+
+/* Arrow Buttons */
+
+.testimonial-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.arrow {
+    width: 42px;
+    height: 35px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+
+    border: 1px solid #ffffff;
+    color: white;
+}
+
+.arrow.next {
+    background-color: white;
+    color: #ff963f;
+}
+
+.arrow:hover {
+    background-color: #e77d2c;
+    color: white;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .stats-testimonial {
+        flex-direction: column;
+    }
+
+    .stats {
+        width: 100%;
+        min-height: 130px;
+    }
+
+    .testimonial {
+        width: 100%;
+        min-height: 170px;
+        padding: 20px;
+    }
+
+    .quote {
+        font-size: 13px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .testimonial {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .quote-icon {
+        font-size: 35px;
+    }
+
+    .testimonial-content {
+        text-align: left;
+    }
+
+    .testimonial-buttons {
+        margin-left: auto;
+    }
+
+    .stat-item h2 {
+        font-size: 23px;
+    }
+
 }

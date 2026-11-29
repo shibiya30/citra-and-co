@@ -1,0 +1,197 @@
+
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+/* Header Section */
+.header {
+    width: 100%;
+    min-height: 120px;
+    padding: 25px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.logo-box {
+    width: 76px;
+    height: 54px;
+    background-color: #ed872e;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, serif;
+    font-size: 24px;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo-text span:last-child {
+    color: #ed872e;
+}
+
+/* Navigation */
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #888888;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: color 0.3s;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: #222222;
+}
+
+/* Header Actions */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-shrink: 0;
+}
+
+.sign-in {
+    text-decoration: none;
+    color: #888888;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.bag {
+    text-decoration: none;
+    color: #ed872e;
+    border: 1px solid #edc29e;
+    border-radius: 30px;
+    padding: 10px 16px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bag-dot {
+    width: 12px;
+    height: 12px;
+    background-color: #ed872e;
+    border-radius: 50%;
+}
+
+/* Page Title */
+.page-title {
+    padding: 55px 5% 35px;
+}
+
+.page-title h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 42px;
+    line-height: 1.45;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #222222;
+}
+
+.page-title h1 span {
+    display: block;
+    color: #e88a43;
+}
+
+/* Responsive Design */
+@media (max-width: 1100px) {
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    .navigation {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .page-title h1 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        justify-content: center;
+        flex-direction: column;
+        padding: 25px 4%;
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+
+    .navigation a {
+        font-size: 11px;
+    }
+
+    .header-actions {
+        justify-content: center;
+    }
+
+    .page-title {
+        padding: 35px 5%;
+    }
+
+    .page-title h1 {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .navigation {
+        gap: 12px;
+    }
+
+    .navigation a {
+        font-size: 10px;
+    }
+
+    .page-title h1 {
+        font-size: 23px;
+    }
+}

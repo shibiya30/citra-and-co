@@ -405,7 +405,6 @@ body {
     border: 1px solid #dddddd;
 }
 
-
 /* Statistics Section */
 
 .stats {
@@ -563,6 +562,519 @@ body {
 
     .stat-item h2 {
         font-size: 23px;
+    }
+
+}
+
+
+/* Collections Section */
+
+.collections {
+    width: 90%;
+    min-height: 340px;
+    margin: 25px auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1.1fr 1fr;
+
+    border: 1px solid #dddddd;
+}
+
+/* LEFT COLUMN - CITRUS PANEL */
+
+.citrus-panel {
+    background-color: #eaf1f1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.citrus-image {
+    width: 280px;
+    height: 260px;
+    position: relative;
+}
+
+/* Orange Slices */
+
+.orange-slice {
+    position: absolute;
+    width: 110px;
+    height: 110px;
+
+    border: 5px solid #ef892d;
+    border-radius: 50%;
+
+    background: repeating-conic-gradient(
+        #f9a044 0deg 2deg,
+        #fff1d9 2deg 4deg,
+        #f9a044 4deg 42deg
+    );
+
+    box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+}
+
+.slice-one {
+    top: 35px;
+    left: 110px;
+}
+
+.slice-two {
+    top: 80px;
+    left: 25px;
+}
+
+.slice-three {
+    width: 125px;
+    height: 65px;
+    top: 145px;
+    left: 105px;
+
+    border-radius: 0 0 100px 100px;
+    transform: rotate(25deg);
+    background: repeating-conic-gradient(
+        #f99a37 0deg 5deg,
+        #fff0d9 5deg 8deg
+    );
+}
+
+/* White Decorative Ball */
+
+.white-ball {
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    left: 35px;
+    bottom: 0;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle at 35% 30%,
+        #ffffff,
+        #f3f1ed,
+        #e3e0dc
+    );
+
+    box-shadow: 15px 15px 20px rgba(0,0,0,0.08);
+}
+
+/* MIDDLE COLUMN - SMALL RITUALS */
+
+.rituals-panel {
+    background-color: #f7f7f7;
+    padding: 45px 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rituals-panel h2 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    color: #c98a56;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+.ritual-description {
+    color: #999999;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+/* Product Card */
+
+.product-card {
+    width: 100%;
+    min-height: 125px;
+
+    background-color: white;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.02);
+}
+
+.product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.product p {
+    font-size: 10px;
+    color: #888888;
+    letter-spacing: 1px;
+}
+
+/* Cup */
+
+.cup {
+    width: 35px;
+    height: 43px;
+    background-color: #e9e4df;
+    border-radius: 7px 7px 10px 10px;
+}
+
+/* Dish */
+
+.dish {
+    width: 70px;
+    height: 30px;
+    background: linear-gradient(
+        #ffffff,
+        #ece8e4
+    );
+    border-radius: 5px 5px 50% 50%;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.08);
+}
+
+/* Candle */
+
+.candle {
+    width: 38px;
+    height: 62px;
+    background: linear-gradient(
+        90deg,
+        #e9b79e,
+        #f6d1bc,
+        #eab69c
+    );
+    border-radius: 5px;
+}
+
+/* Ritual Navigation Dots */
+
+.ritual-dots {
+    display: flex;
+    gap: 13px;
+    margin-top: 25px;
+}
+
+.ritual-dots span {
+    width: 10px;
+    height: 10px;
+    border: 2px solid #cccccc;
+    border-radius: 50%;
+}
+
+.ritual-dots .selected {
+    background-color: #ed8738;
+    border-color: #ed8738;
+}
+
+/* RIGHT COLUMN - FRESH PICKS */
+
+.fresh-panel {
+    background-color: #ff963f;
+    padding: 30px 25px;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.fresh-panel h2 {
+    font-family: Georgia, serif;
+    color: #fff0d9;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+/* Large Orange Fruit */
+
+.fresh-orange {
+    width: 185px;
+    height: 185px;
+
+    position: absolute;
+    top: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle at 35% 30%,
+        #ffc17c,
+        #ff982e,
+        #ed7818,
+        #d96813
+    );
+
+    box-shadow: 12px 18px 22px rgba(139, 73, 19, 0.13);
+}
+
+/* Orange Leaf */
+
+.orange-leaf {
+    position: absolute;
+    width: 28px;
+    height: 17px;
+    top: -5px;
+    right: 65px;
+
+    background-color: #527d36;
+    border-radius: 100% 0 100% 0;
+
+    transform: rotate(35deg);
+}
+
+/* Fresh Navigation Buttons */
+
+.fresh-buttons {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+
+    display: flex;
+    gap: 12px;
+}
+
+.fresh-arrow {
+    width: 27px;
+    height: 27px;
+
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.fresh-arrow.active {
+    background-color: white;
+    color: #ed8738;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .collections {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .fresh-panel {
+        grid-column: 1 / 3;
+        min-height: 320px;
+    }
+
+    .fresh-orange {
+        top: 65px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .collections {
+        grid-template-columns: 1fr;
+    }
+
+    .citrus-panel,
+    .rituals-panel,
+    .fresh-panel {
+        min-height: 320px;
+    }
+
+    .fresh-panel {
+        grid-column: auto;
+    }
+
+    .rituals-panel {
+        padding: 35px 20px;
+    }
+
+    .product-card {
+        gap: 20px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .product-card {
+        gap: 15px;
+    }
+
+    .dish {
+        width: 55px;
+    }
+
+    .fresh-orange {
+        width: 165px;
+        height: 165px;
+    }
+
+}
+
+/* Crafted Slowly & Feature Cards Section */
+
+.crafted-section {
+    width: 90%;
+    min-height: 300px;
+    margin: 30px auto;
+    padding: 55px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+}
+
+/* Left Content */
+
+.crafted-content {
+    width: 35%;
+}
+
+.crafted-content h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 21px;
+    line-height: 1.5;
+    letter-spacing: 1.5px;
+    color: #252525;
+    margin-bottom: 18px;
+}
+
+.crafted-content h2 span {
+    color: #d98b53;
+}
+
+.crafted-content p {
+    font-size: 14px;
+    color: #888888;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.crafted-content .signature {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #aaa09a;
+    margin-top: 20px;
+}
+
+/* Feature Cards Container */
+
+.feature-cards {
+    width: 65%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Individual Feature Card */
+
+.feature-card {
+    flex: 1;
+    min-height: 155px;
+    padding: 25px 10px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background-color: #ffffff;
+    border: 1px solid #e3e3e3;
+    border-radius: 7px;
+}
+
+/* Highlight First Card */
+
+.feature-card.highlighted {
+    border: 2px solid #edc7a7;
+
+    box-shadow:
+        0 8px 25px rgba(218, 143, 91, 0.12);
+}
+
+/* Feature Title */
+
+.feature-title {
+    font-size: 11px;
+    color: #999999;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+/* Feature Number */
+
+.feature-card h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 27px;
+    color: #d98b53;
+    margin-bottom: 10px;
+}
+
+/* Feature Description */
+
+.feature-description {
+    font-size: 12px;
+    color: #999999;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+
+    .crafted-section {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 40px;
+    }
+
+    .crafted-content {
+        width: 100%;
+    }
+
+    .feature-cards {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .crafted-section {
+        width: 95%;
+        padding: 30px 20px;
+    }
+
+    .feature-cards {
+        flex-direction: column;
+    }
+
+    .feature-card {
+        width: 100%;
+        min-height: 140px;
+    }
+
+    .crafted-content h2 {
+        font-size: 19px;
     }
 
 }

@@ -10,6 +10,7 @@ body {
     font-family: Arial, sans-serif;
     background-color: #ffffff;
     color: #222222;
+    border: 1px solid #dddddd;
 }
 
 /* Keep in-page navigation smooth when a section link is selected. */
@@ -206,9 +207,8 @@ html {
 .hero {
     width: 90%;
     min-height: 450px;
-    margin: 20px auto;
+    margin: 20px auto 0;
     padding: 55px 60px;
-    margin-bottom: 0;
 
     display: flex;
     align-items: center;
@@ -408,8 +408,7 @@ html {
 .stats-testimonial {
     width: 90%;
     min-height: 155px;
-    margin: 55px auto;
-    margin-bottom: 0;
+    margin: 0 auto;
 
     display: flex;
     align-items: stretch;
@@ -588,7 +587,7 @@ html {
 .collections {
     width: 90%;
     min-height: 340px;
-    margin: 25px auto;
+    margin: 25px auto 35px;
 
     display: grid;
     grid-template-columns: 1fr 1.1fr 1fr;
@@ -947,7 +946,7 @@ html {
 .crafted-section {
     width: 90%;
     min-height: 300px;
-    margin: 30px auto;
+    margin: 0 auto 30px;
     padding: 55px 5%;
 
     display: flex;

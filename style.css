@@ -2359,3 +2359,93 @@ body {
     }
 
 }
+
+/* Screenshot 9 - Footer */
+
+.site-footer {
+    width: 90%;
+    min-height: 75px;
+
+    margin: 30px auto 20px;
+    padding: 20px 4%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #ffffff;
+
+    border-top: 2px solid #dddddd;
+}
+
+/* Copyright Text */
+
+.copyright {
+    color: #aaaaaa;
+
+    font-size: 10px;
+    font-weight: 500;
+
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+/* Footer Navigation */
+
+.footer-navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Footer Links */
+
+.footer-navigation a {
+    color: #999999;
+
+    text-decoration: none;
+
+    font-size: 10px;
+    font-weight: 500;
+
+    letter-spacing: 2px;
+
+    transition: color 0.3s;
+}
+
+/* Hover Effect */
+
+.footer-navigation a:hover {
+    color: #f58225;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .site-footer {
+        flex-direction: column;
+        justify-content: center;
+        gap: 18px;
+
+        padding: 25px 15px;
+        text-align: center;
+    }
+
+    .copyright {
+        font-size: 9px;
+        line-height: 1.8;
+    }
+
+    .footer-navigation {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .footer-navigation a {
+        font-size: 9px;
+    }
+
+}

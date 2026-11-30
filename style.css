@@ -1,5 +1,3 @@
-
-/* General Styles */
 * {
     margin: 0;
     padding: 0;
@@ -13,7 +11,6 @@ body {
     border: 1px solid #dddddd;
 }
 
-/* Keep in-page navigation smooth when a section link is selected. */
 html {
     scroll-behavior: smooth;
 }
@@ -215,12 +212,10 @@ html {
     justify-content: space-between;
     gap: 30px;
 
-    background: linear-gradient(
-        120deg,
-        #f0ede8,
-        #f7f1ed,
-        #eeeee7
-    );
+    background: linear-gradient(120deg,
+            #f0ede8,
+            #f7f1ed,
+            #eeeee7);
 }
 
 /* Left Content */
@@ -448,6 +443,7 @@ html {
     letter-spacing: 2px;
     font-weight: bold;
 }
+
 /* Testimonial Section */
 
 .testimonial {
@@ -621,13 +617,11 @@ html {
     border: 5px solid #ef892d;
     border-radius: 50%;
 
-    background: repeating-conic-gradient(
-        #f9a044 0deg 2deg,
-        #fff1d9 2deg 4deg,
-        #f9a044 4deg 42deg
-    );
+    background: repeating-conic-gradient(#f9a044 0deg 2deg,
+            #fff1d9 2deg 4deg,
+            #f9a044 4deg 42deg);
 
-    box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
 }
 
 .slice-one {
@@ -648,10 +642,8 @@ html {
 
     border-radius: 0 0 100px 100px;
     transform: rotate(25deg);
-    background: repeating-conic-gradient(
-        #f99a37 0deg 5deg,
-        #fff0d9 5deg 8deg
-    );
+    background: repeating-conic-gradient(#f99a37 0deg 5deg,
+            #fff0d9 5deg 8deg);
 }
 
 /* White Decorative Ball */
@@ -665,14 +657,12 @@ html {
 
     border-radius: 50%;
 
-    background: radial-gradient(
-        circle at 35% 30%,
-        #ffffff,
-        #f3f1ed,
-        #e3e0dc
-    );
+    background: radial-gradient(circle at 35% 30%,
+            #ffffff,
+            #f3f1ed,
+            #e3e0dc);
 
-    box-shadow: 15px 15px 20px rgba(0,0,0,0.08);
+    box-shadow: 15px 15px 20px rgba(0, 0, 0, 0.08);
 }
 
 /* MIDDLE COLUMN - SMALL RITUALS */
@@ -715,7 +705,7 @@ html {
     align-items: center;
     gap: 35px;
 
-    box-shadow: 0 3px 10px rgba(0,0,0,0.02);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.02);
 }
 
 .product {
@@ -745,12 +735,10 @@ html {
 .dish {
     width: 70px;
     height: 30px;
-    background: linear-gradient(
-        #ffffff,
-        #ece8e4
-    );
+    background: linear-gradient(#ffffff,
+            #ece8e4);
     border-radius: 5px 5px 50% 50%;
-    box-shadow: 0 3px 5px rgba(0,0,0,0.08);
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.08);
 }
 
 /* Candle */
@@ -758,12 +746,10 @@ html {
 .candle {
     width: 38px;
     height: 62px;
-    background: linear-gradient(
-        90deg,
-        #e9b79e,
-        #f6d1bc,
-        #eab69c
-    );
+    background: linear-gradient(90deg,
+            #e9b79e,
+            #f6d1bc,
+            #eab69c);
     border-radius: 5px;
 }
 
@@ -818,13 +804,11 @@ html {
 
     border-radius: 50%;
 
-    background: radial-gradient(
-        circle at 35% 30%,
-        #ffc17c,
-        #ff982e,
-        #ed7818,
-        #d96813
-    );
+    background: radial-gradient(circle at 35% 30%,
+            #ffc17c,
+            #ff982e,
+            #ed7818,
+            #d96813);
 
     box-shadow: 12px 18px 22px rgba(139, 73, 19, 0.13);
 }
@@ -1170,14 +1154,12 @@ html {
 
     border-radius: 50%;
 
-    background: radial-gradient(
-        circle at 30% 25%,
-        #ffb24e,
-        #f58219,
-        #dc670d
-    );
+    background: radial-gradient(circle at 30% 25%,
+            #ffb24e,
+            #f58219,
+            #dc670d);
 
-    box-shadow: 2px 5px 8px rgba(0,0,0,0.08);
+    box-shadow: 2px 5px 8px rgba(0, 0, 0, 0.08);
 }
 
 .fruit::before {
@@ -1225,16 +1207,14 @@ html {
     top: 65px;
     left: 0;
 
-    background: linear-gradient(
-        100deg,
-        #e8e7e3,
-        #ffffff,
-        #e9e7e3
-    );
+    background: linear-gradient(100deg,
+            #e8e7e3,
+            #ffffff,
+            #e9e7e3);
 
     border-radius: 5px 5px 50% 50%;
 
-    box-shadow: 10px 20px 20px rgba(0,0,0,0.08);
+    box-shadow: 10px 20px 20px rgba(0, 0, 0, 0.08);
 }
 
 /* Ceramic Vase */
@@ -1247,12 +1227,10 @@ html {
     left: 63%;
     top: 135px;
 
-    background: linear-gradient(
-        90deg,
-        #e5e4e0,
-        #ffffff,
-        #e8e6e2
-    );
+    background: linear-gradient(90deg,
+            #e5e4e0,
+            #ffffff,
+            #e8e6e2);
 
     border-radius: 5px 5px 2px 2px;
 }
@@ -1275,13 +1253,11 @@ html {
     height: 65px;
     top: -85px;
 
-    background: repeating-linear-gradient(
-        to bottom,
-        #c5a36d 0px,
-        #c5a36d 3px,
-        #f1dfbd 4px,
-        #c5a36d 7px
-    );
+    background: repeating-linear-gradient(to bottom,
+            #c5a36d 0px,
+            #c5a36d 3px,
+            #f1dfbd 4px,
+            #c5a36d 7px);
 
     border-radius: 50%;
 }
@@ -1306,10 +1282,8 @@ html {
     left: 78%;
     top: 230px;
 
-    background: linear-gradient(
-        #ffffff,
-        #e9e7e2
-    );
+    background: linear-gradient(#ffffff,
+            #e9e7e2);
 
     border-radius: 8px 8px 45% 45%;
 }
@@ -1352,16 +1326,14 @@ html {
     left: 42%;
     bottom: 45px;
 
-    background: radial-gradient(
-        circle at 30% 25%,
-        #ffb34f,
-        #f47b13,
-        #db660c
-    );
+    background: radial-gradient(circle at 30% 25%,
+            #ffb34f,
+            #f47b13,
+            #db660c);
 
     border-radius: 50%;
 
-    box-shadow: 8px 12px 15px rgba(0,0,0,0.08);
+    box-shadow: 8px 12px 15px rgba(0, 0, 0, 0.08);
 }
 
 .single-orange::before {
@@ -1390,7 +1362,7 @@ html {
     justify-content: space-between;
     gap: 15px;
 
-    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
 }
 
 /* Product Information */
@@ -1450,12 +1422,10 @@ html {
     width: 115px;
     height: 115px;
 
-    background: radial-gradient(
-        circle at 35% 30%,
-        #f9dfc8,
-        #f4c4a4,
-        #e9aa82
-    );
+    background: radial-gradient(circle at 35% 30%,
+            #f9dfc8,
+            #f4c4a4,
+            #e9aa82);
 
     border-radius: 50%;
 }
@@ -1468,12 +1438,10 @@ html {
     width: 48px;
     height: 68px;
 
-    background: linear-gradient(
-        90deg,
-        #d5a174,
-        #e8b98f,
-        #d2a071
-    );
+    background: linear-gradient(90deg,
+            #d5a174,
+            #e8b98f,
+            #d2a071);
 
     left: 34px;
     bottom: 22px;
@@ -1668,11 +1636,9 @@ html {
 /* LEFT - JOURNAL BANNER */
 
 .journal-banner {
-    background: linear-gradient(
-        120deg,
-        #ff963f,
-        #ffad70
-    );
+    background: linear-gradient(120deg,
+            #ff963f,
+            #ffad70);
 
     padding: 45px 35px;
 
@@ -1850,12 +1816,10 @@ html {
     position: relative;
     width: 28px;
     height: 52px;
-    background: linear-gradient(
-        90deg,
-        #e4e0db,
-        #f2efeb,
-        #dedbd6
-    );
+    background: linear-gradient(90deg,
+            #e4e0db,
+            #f2efeb,
+            #dedbd6);
 
     border-radius: 5px;
     margin-top: 15px;
@@ -1876,12 +1840,10 @@ html {
     width: 40px;
     height: 40px;
 
-    background: radial-gradient(
-        circle at 30% 25%,
-        #ffb74e,
-        #f58219,
-        #dd690c
-    );
+    background: radial-gradient(circle at 30% 25%,
+            #ffb74e,
+            #f58219,
+            #dd690c);
 
     border-radius: 50%;
 }
@@ -1892,12 +1854,10 @@ html {
     width: 23px;
     height: 23px;
 
-    background: radial-gradient(
-        circle at 30% 25%,
-        #ffb74e,
-        #f58219,
-        #dd690c
-    );
+    background: radial-gradient(circle at 30% 25%,
+            #ffb74e,
+            #f58219,
+            #dd690c);
 
     border-radius: 50%;
     margin-top: 25px;
@@ -1912,10 +1872,8 @@ html {
     border: 4px solid #ed8a35;
     border-radius: 50%;
 
-    background: repeating-conic-gradient(
-        #f7a144 0deg 2deg,
-        #fff2d9 2deg 5deg
-    );
+    background: repeating-conic-gradient(#f7a144 0deg 2deg,
+            #fff2d9 2deg 5deg);
 
     display: flex;
     justify-content: center;
@@ -1975,6 +1933,7 @@ html {
     }
 
 }
+
 /* Screenshot 8 - Visit Our Studio & Newsletter Form */
 
 .visit-newsletter {

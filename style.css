@@ -1081,7 +1081,7 @@ html {
 
 }
 
-/* Screenshot 6 - Shop / Studio Pick Product Card */
+/*  Shop / Studio Pick Product Card */
 
 .studio-section {
     width: 90%;
@@ -1620,7 +1620,7 @@ html {
 
 }
 
-/* Screenshot 7 - Journal & Shop the Look */
+/*  Journal & Shop the Look */
 
 .journal-section {
     width: 90%;
@@ -1934,7 +1934,7 @@ html {
 
 }
 
-/* Screenshot 8 - Visit Our Studio & Newsletter Form */
+/*  Visit Our Studio & Newsletter Form */
 
 .visit-newsletter {
     width: 90%;
@@ -2316,7 +2316,7 @@ html {
 }
 
 
-/* RESPONSIVE DESIGN 
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 600px) {
 
@@ -2344,4 +2344,4 @@ html {
         font-size: 9px;
     }
 
-}*/
+}
